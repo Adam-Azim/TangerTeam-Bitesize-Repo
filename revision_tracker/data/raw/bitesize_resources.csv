@@ -1,0 +1,15 @@
+ResourceID,TopicID,ResourceTitle,ResourceType,EstimatedMinutes,URL
+1,1,Introduction to Algorithms,Article,20,https://www.bbcbitesize.co.uk/computerscience/algorithms/introduction
+2,1,Algorithm Quiz,Quiz,15,https://www.bbcbitesize.co.uk/computerscience/algorithms/quiz
+3,2,Python Programming Basics,Article,25,https://www.bbcbitesize.co.uk/computerscience/programming/python-basics
+4,2,Programming Quiz,Quiz,15,https://www.bbcbitesize.co.uk/computerscience/programming/quiz
+5,3,Database Design Fundamentals,Video,30,https://www.bbcbitesize.co.uk/computerscience/databases/database-design
+6,4,Network Topologies Explained,Video,20,https://www.bbcbitesize.co.uk/computerscience/networks/topologies
+7,5,Systems Architecture Revision Guide,Article,25,https://www.bbcbitesize.co.uk/computerscience/architecture/revision
+8,6,Cyber Threats Overview,Article,25,https://www.bbcbitesize.co.uk/cybersecurity/threats/overview
+9,7,Social Engineering Scenarios,Quiz,15,https://www.bbcbitesize.co.uk/cybersecurity/social-engineering/scenarios
+10,8,Securing Networks,Video,35,https://www.bbcbitesize.co.uk/cybersecurity/network-security/securing-networks
+11,9,Cryptography Basics,Article,30,https://www.bbcbitesize.co.uk/cybersecurity/cryptography/basics
+12,9,Cryptography Knowledge Check,Quiz,10,https://www.bbcbitesize.co.uk/cybersecurity/cryptography/quiz
+13,10,Cyber Law and Ethics,Article,20,https://www.bbcbitesize.co.uk/cybersecurity/legal-ethical/revision
+14,10,Cyber Law Quick Quiz,Quiz,10,https://www.bbcbitesize.co.uk/cybersecurity/legal-ethical/quiz
